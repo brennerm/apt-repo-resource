@@ -1,0 +1,14 @@
+ 
+  {
+    "check_every": "24h",
+    "name": "augeas-lenses-package",
+    "source": {
+      "package": "augeas-lenses",
+      "repositories": [
+        "deb http://archive.ubuntu.com/ubuntu/ jammy main universe"
+      ]
+    },
+    "version": {"id": "1.13.0-1"},
+    "params": {"download_deb": "True" },
+    "type": "apt-package"
+  }
