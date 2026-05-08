@@ -1,8 +1,8 @@
-ARG base_image=python:3.6-alpine
+ARG base_image=python:3.14-alpine
 
 FROM ${base_image}
 
-RUN pip install apt-repo packaging
+RUN pip install apt-repo packaging requests
 
 COPY scripts/check.py /opt/resource/check
 COPY scripts/in.py /opt/resource/in
